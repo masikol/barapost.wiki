@@ -1,6 +1,8 @@
 
 1. **Python 3** (https://www.python.org/). Barapost is tested on Python interpreter version 3.8.0.
 
+  Barapost won't work on Python 2X, please, use Python 3X.
+
 2. **BLAST+** toolkit is used by "barapost.py" for building a database and aligning.
 
    It can be downloaded here: ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/
