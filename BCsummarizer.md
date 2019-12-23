@@ -6,7 +6,7 @@
 This script can be useful, because basecallers (popular Guppy, in particular) often missasign names of input FAST5 and output FASTQ files. In result, source FAST5
   and basecalled FASTQ files contain different reads although their names match one another.
 
-**Pre-requirements**: `h5py` Python package is necessary for working with FAST5 files. See [Pre-requirements](#pre-requirements) section above for installation details.
+**Pre-requirements**: `h5py` Python package is necessary for working with FAST5 files. See [Pre-requirements](https://www.github.com/masikol/barapost/wiki/Pre-requirements) section above for installation details.
 
 ### Options:
 

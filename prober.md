@@ -10,7 +10,7 @@ It means that you should not process all your data by "prober.py' -- it would ta
 
 Obviously, a probing batch cannot cover all variety of a data set, so some sequences can be spuriously recognized as "unknown" while processing by "barapost.py". But you always can run "prober.py" again on "unknown" sequences.
 
-This script processes FASTQ and FASTA (as well as '.fastq.gz' and '.fasta.gz') files.
+This script processes FASTQ and FASTA (as well as `.fastq.gz` and `.fasta.gz`) files.
 
 If you have your own FASTA files that can be used as database to align against, you can omit "prober.py" step and go to "barapost.py" (see `-l` option in "barapost.py" description).
 
