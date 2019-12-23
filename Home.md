@@ -1,3 +1,21 @@
 Welcome to the barapost wiki!
 
 **"Barapost"** command line toolkit is designed for FASTA, FASTQ and FAST5 files sorting (i.e. separation into different files) according to taxonomic classification of nucleotide sequences stored in them.
+
+- [Pre-requirements](#https://www.github.com/masikol/barapost/wiki/Pre-requirements)
+- [1. prober](#https://www.github.com/masikol/barapost/wiki/prober)
+  - [Options](#https://www.github.com/masikol/barapost/wiki/prober#options)
+  - [Explanation of output files](#https://www.github.com/masikol/barapost/wiki/prober#explanation-of-output-files)
+  - [Examples](#https://www.github.com/masikol/barapost/wiki/prober#examples)
+- [2. barapost](#https://www.github.com/masikol/barapost/wiki/barapost)
+  - [Options](#https://www.github.com/masikol/barapost/wiki/barapost#options)
+  - [Explanation of output files](#https://www.github.com/masikol/barapost/wiki/barapost#explanation-of-output-files)
+  - [Examples](#https://www.github.com/masikol/barapost/wiki/barapost#examples)
+- [3. fastQA5-sorter](#https://www.github.com/masikol/barapost/wiki/fastQA5-sorter)
+  - [Options](#https://www.github.com/masikol/barapost/wiki/barapost#options)
+  - [Explanation of output files](#https://www.github.com/masikol/barapost/wiki/barapost#explanation-of-output-files)
+  - [Examples](#https://www.github.com/masikol/barapost/wiki/barapost#examples)
+  - [FAST5 sorting](#FAST5-sorting)
+  - [FAST5 untwisting](#FAST5-untwisting)
+  - [BCsummarizer](#https://www.github.com/masikol/barapost/wiki/BCsummarizer)
+- [Examples of usage in combination](#https://www.github.com/masikol/barapost/wiki/Examples-of-usage-in-combination)
