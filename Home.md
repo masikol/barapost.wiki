@@ -18,5 +18,5 @@ Welcome to the barapost wiki!
   - [Examples](https://www.github.com/masikol/barapost/wiki/fastQA5-sorter#examples)
   - [FAST5 sorting](https://www.github.com/masikol/barapost/wiki/fastQA5-sorter#FAST5-sorting)
   - [FAST5 untwisting](https://www.github.com/masikol/barapost/wiki/fastQA5-sorter#FAST5-untwisting)
-  - [BCsummarizer](https://www.github.com/masikol/fastQA5-sorter/wiki/BCsummarizer)
+  - [BCsummarizer](https://www.github.com/masikol/barapost/wiki/BCsummarizer)
 - [Examples of usage in combination](https://www.github.com/masikol/barapost/wiki/Examples-of-usage-in-combination)
