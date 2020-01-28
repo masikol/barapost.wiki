@@ -13,7 +13,7 @@ Moreover, it can sort FAST5 files according to taxonomic annotation of FASTQ fil
 - sorting sensitivity (see `-s` option): `"genus"`;
 - output directory (`-o` option): directory named `fastQA_sorter_result_<date_and_time_of_run>`
   nested in current directory;
-- minimum mean quality of a read to keep (`-q` option): 20 (Phred33);
+- minimum mean quality of a read to keep (`-q` option): 15;
 - length filtering (`-m` option) is disabled by default;
 - "FAST5 untwisting" is disalbed by default;
 - Number of threads to launch (`-t` option): 1;
@@ -45,9 +45,9 @@ Moreover, it can sort FAST5 files according to taxonomic annotation of FASTQ fil
         Available values: "genus", "species".
         Default value is "genus";
 
-    -q (--min-ph33-qual) --- minimum mean Phred33 quality of a read to keep.
+    -q (--min-ph33-qual) --- minimum mean Q quality of a read to keep.
         Reads of lower quality will be written to separate "trash" file.
-        Default value: 20;
+        Default value: 15;
 
     -m (--min-seq-len) --- minimum length of a sequence to keep.
         Shorter sequences will be written to separate "trash" file.
