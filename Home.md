@@ -1,8 +1,9 @@
 Welcome to the barapost wiki!
 
-**"Barapost"** command line toolkit is designed for FASTA, FASTQ and FAST5 files sorting (i.e. separation into different files) according to taxonomic classification of nucleotide sequences stored in them.
+**"Barapost"** command line toolkit is designed for sorting FASTA, FASTQ and FAST5 files (i.e. separation into different files) according to taxonomic classification of nucleotide sequences stored in them. Classification is implemented as finding the most similar reference sequence in a nucleotide database: remotely using NCBI BLAST web serveice or on a local machine with BLAST+ toolkit.
 
 - [Pre-requirements](https://www.github.com/masikol/barapost/wiki/Pre-requirements)
+- [Installation](https://www.github.com/masikol/barapost/wiki/Installation)
 - [1. prober](https://www.github.com/masikol/barapost/wiki/prober)
   - [Options](https://www.github.com/masikol/barapost/wiki/prober#options)
   - [Explanation of output files](https://www.github.com/masikol/barapost/wiki/prober#explanation-of-output-files)
@@ -19,4 +20,4 @@ Welcome to the barapost wiki!
   - [FAST5 sorting](https://www.github.com/masikol/barapost/wiki/fastQA5-sorter#FAST5-sorting)
   - [FAST5 untwisting](https://www.github.com/masikol/barapost/wiki/fastQA5-sorter#FAST5-untwisting)
   - [BCsummarizer](https://www.github.com/masikol/barapost/wiki/BCsummarizer)
-- [Examples of usage in combination](https://www.github.com/masikol/barapost/wiki/Examples-of-usage-in-combination)
+- [Workflow examples](https://www.github.com/masikol/barapost/wiki/Workflow-examples)

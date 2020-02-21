@@ -1,16 +1,16 @@
 
-1. **Python 3** (https://www.python.org/). Barapost is tested on Python interpreter version 3.8.0.
+1. **Python 3** (https://www.python.org/). Barapost is tested on Python interpreter version 3.8.1.
 
   Barapost won't work on Python 2X, please, use Python 3X.
 
-2. **BLAST+** toolkit is used by "barapost.py" for building a database and aligning.
+2. **BLAST+** toolkit is used by "barapost.py" for creating a database and aligning.
 
    It can be downloaded here: ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/
 
    **Installation:**
 
    - Linux: download tarball, unpack it and add `bin/` directory from unpacked tree to `PATH` variable.
-     (this should also work for macOS, but I have not checked it)
+     (this should also work for macOS)
 
    - Windows: download `.exe` executable, run it and follow installation. Do not forget to add "BLAST+" to `PATH` during installation (you will see corresponding checkbox at one of installation steps).
 
@@ -24,7 +24,7 @@
 
    **Installation**:
 
-   - Linux (assumming that your packet manager is `apt` and you use `pip3` to install Python side packages):
+   - Linux (assumming that your packet manager is `apt` and you use `pip3` as Python package installer):
      ```
      apt install libhdf5-dev
      pip3 install h5py
