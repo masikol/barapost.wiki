@@ -5,7 +5,7 @@
 
 `prober.py && barapost.py && fastQA5-sorter.py`
 
-#### 2. You can try Barapost on test dataset named `test_reads.fastq` in `test_data` directory (there are 10 reads in this file):
+#### 2. You can try Barapost on test dataset named `test_reads.fastq` in `examples` directory (there are 10 reads in this file):
 
 Classify 4 (`-b 4`) reads with "prober.py". Two requests will be sent to NCBI BLAST server, each containing 2 (`-p 2`) reads. Search only among Bacteria (`-g 2`) reference sequences:
 
