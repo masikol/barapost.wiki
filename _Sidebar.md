@@ -1,5 +1,6 @@
 * [**Home**](home)
 * [**Pre-requirements**](pre-requirements)
+* [**Installation**](intallation)
 * [**prober**](prober)
 * [**barapost**](barapost)
 * [**fastQA5-sorter**](fastQA5-sorter)

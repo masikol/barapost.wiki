@@ -11,10 +11,12 @@ Moreover, it can sort FAST5 files according to taxonomic annotation of FASTQ fil
 - sorting sensitivity (see `-s` option): `1` (genus);
 - output directory (`-o` option): directory named `fastQA_sorter_result_<date_and_time_of_run>`
   nested in working directory;
-- minimum mean quality of a read to keep (`-q` option): 10;
-- filtering by length (`-m` option) is disabled;
 - "FAST5 untwisting" is disalbed;
 - number of CPU threads to use (`-t` option): 1;
+- minimum mean quality of a read to keep (`-q` option): 10;
+- filtering by length (`-m` option) is disabled;
+- filtering by alignment identity (`-i` option) is disabled;
+- filtering by alignment coverage (`-c` option) is disabled;
 
 ### Options
 
@@ -40,14 +42,6 @@ Moreover, it can sort FAST5 files according to taxonomic annotation of FASTQ fil
         i.e. the lowest taxonomy rank that sorter regards;
         Available values: 0 for species, 1 for genus. Default is 1 (genus);
 
-    -q (--min-qual) --- minimum mean Q quality of a read to keep.
-        Reads of lower quality will be written to separate "trash" file.
-        Default value: 10;
-
-    -m (--min-seq-len) --- minimum length of a sequence to keep.
-        Shorter sequences will be written to separate "trash" file.
-        Filtering by length is disabled by default;
-
     -u (--untwist-fast5) --- flag option. If specified, FAST5 files will be
         sorted considering that corresponding FASTQ files may contain reads from other FAST5 files
         and reads from a particular FAST5 file may be ditributed among multiple FASTQ files.
@@ -63,6 +57,26 @@ Moreover, it can sort FAST5 files according to taxonomic annotation of FASTQ fil
         Affects only FASTA and FASTQ sorting (for resons see section "Notes about sorting" #6).
         Sorter processes FAST5 files in 1 thread anyway
         (but it can perform "FAST5 untwisting" in parallel);
+
+Filter options:
+
+    -q (--min-qual) --- threshold for quality filter;
+        Reads of lower quality will be written to separate "trash" file;
+        Default value: 10;
+
+    -m (--min-seq-len) ---threshold for query length filter.
+        Shorter sequences will be written to separate "trash" file (see Example #2).
+        This filter is disabled by default;
+
+    -i (--min-pident) --- threshold for alignment identity filter (in percents).
+        Sequences, which align to best hit with lower identity will be
+          written to separate "trash" file (see Example #2).
+        This filter is disabled by default;
+
+    -c (--min-coverage) --- threshold for alignment coverage filter (in percents).
+        Sequences, which align to best hit with lower coverage will be
+          written to separate "trash" file (see Example #2).
+        This filter is disabled by default;
 ```
 
 ### Notes about sorting
@@ -124,9 +138,9 @@ Note for Windows users: `./fastQA5-sorter.py` won't work on Windows -- type `py 
 
 `fastQA5-sorter.py`
 
-  2. Process all files starting with "some_fasta" in the working directory with default settings. Move reads with mean quality < Q15 to "trash" file. Move sequences with shorter than 3000 b.p. to "trash" file. Do not compress output files:
+  2. Process all files starting with "some_fasta" in the working directory with default settings. Move reads with mean quality < Q15 to "trash" file. Move sequences with shorter than 3000 b.p. to "trash" file. Move sequences, which align to best hit with identity or coverage lower than 90% to "trash" file. Do not compress output files:
 
-`fastQA5-sorter.py some_my_fastq* -q 15 -m 3000 -z 0`
+`fastQA5-sorter.py some_my_fastq* -q 15 -m 3000 -i 90 -c 90 -z 0`
 
   3. Process one FASTQ file with default settings. File `reads.fastq` has been already classified and results of classification are in directory `prober_outdir`:
 
