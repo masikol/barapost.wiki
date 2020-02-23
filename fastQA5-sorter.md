@@ -20,7 +20,7 @@ Moreover, it can sort FAST5 files according to taxonomic annotation of FASTQ fil
 
 ### Options
 
-- Files that you want "fastQA5-sorter.py" to process should be specified as positional arguments (see EXAMPLE #2 below).
+Files that you want "fastQA5-sorter.py" to process should be specified as positional arguments (see Examples below).
 
 ```
     -h (--help) --- show help message.
@@ -58,7 +58,9 @@ Moreover, it can sort FAST5 files according to taxonomic annotation of FASTQ fil
         Sorter processes FAST5 files in 1 thread anyway
         (but it can perform "FAST5 untwisting" in parallel);
 
-Filter options:
+Filters:
+
+  Quality and length filters:
 
     -q (--min-qual) --- threshold for quality filter;
         Reads of lower quality will be written to separate "trash" file;
@@ -68,18 +70,31 @@ Filter options:
         Shorter sequences will be written to separate "trash" file (see Example #2).
         This filter is disabled by default;
 
-    -i (--min-pident) --- threshold for alignment identity filter (in percents).
+  Alignment significance filters:
+
+    -i (--min-pident) --- threshold (in percents) for alignment identity filter.
         Sequences, which align to best hit with lower identity will be
-          written to separate "trash" file (see Example #2).
+          written to separate "align_trash" file (see Example #2).
         This filter is disabled by default;
 
-    -c (--min-coverage) --- threshold for alignment coverage filter (in percents).
+    -c (--min-coverage) --- threshold (in percents) for alignment coverage filter.
         Sequences, which align to best hit with lower coverage will be
-          written to separate "trash" file (see Example #2).
+          written to separate "align_trash" file (see Example #2).
         This filter is disabled by default;
 ```
 
-### Notes about sorting
+
+### Explanation of output files
+
+- sorted files named according to taxonomic classification of input sequences (e.g. `Pseudomonas.fastq.gz`, `Pectobacterium_carotovorum.fast5` and so on);
+- `trash` file. Too short (see `-m` option) and/or low-quality (see `-q` option) sequences will be placed in this file;
+- `align_trash` file. Sequences, which align to their best hit with low identity (see `-i` option) or coverage (see `-c` option) will be placed in this file;
+
+  Note that sorter applies identity and coverage filters after quality and length ones. It means that only those sequences will be placed to `align_trash` file, which pass quality and length filters.
+
+- "unknown" file in which unclassified sequences will be placed;
+
+### Sorting details
 
 1. If you include SPAdes or a5 assembly FASTA files (files that contain contigs) to your database, sequences that hit them will be sorted in a specific way. There can be two situations:
 
@@ -90,12 +105,6 @@ Filter options:
     "fastQA5-sorter.py" decides whether it is a SPAdes assembly file or a a5 one by looking at sequence IDs in these files. If ID is like `"NODE_1_length_245432_cov_23.5412"` -- probably it is SPAdes work. If ID is like `"scaffold_1"` -- it looks just like a5 output. "fastQA5-sorter.py" regards only the first sequnce ID in file.
 
 2. Parallel FAST5 sorting is not embedded and perhaps won't be -- it gives no performance profit. The point is that writing to FAST5 files takes much more time than 'calculating'. Thus threads mostly just stay in a queue for writing rather than doing their work.
-
-### Explanation of output files
-
-- sorted files named according to taxonomic classification of input sequences (e.g. `Pseudomonas.fastq.gz`, `Pectobacterium_carotovorum.fast5` and so on);
-- "trash" file in which too short (see `-m` option) and/or low-quality (see `-q` option) sequences will pe placed;
-- "unknown" file in which unclassified sequences will be placed;
 
 ## FAST5 sorting
 

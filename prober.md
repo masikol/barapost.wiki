@@ -51,7 +51,7 @@ If you have your own FASTA files that can be used as reference sequences databas
        Default is 0 (megaBlast);
 
  *  -g (--organisms) --- TaxIDs of organisms to align your sequences against. I.e. 'nr/nt' database slices.
-       Format of value (see EXAMPLES #4 and #5 below.):
+       Format of value (see Examples #4 and #5 below.):
          <organism1_taxid>,<organism2_taxid>...
        Spaces are NOT allowed.
        Default value is full 'nr/nt' database, i.e. no slices.
