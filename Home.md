@@ -10,7 +10,6 @@ Welcome to the barapost wiki!
   - [Examples](https://www.github.com/masikol/barapost/wiki/prober#examples)
 - [2. barapost](https://www.github.com/masikol/barapost/wiki/barapost)
   - [Options](https://www.github.com/masikol/barapost/wiki/barapost#options)
-  - [Using your own FASTA files as database](https://www.github.com/masikol/barapost/wiki/barapost#notes-about-using-your-own-FASTA-files-as-database)
   - [Explanation of output files](https://www.github.com/masikol/barapost/wiki/barapost#explanation-of-output-files)
   - [Examples](https://www.github.com/masikol/barapost/wiki/barapost#examples)
 - [3. fastQA5-sorter](https://www.github.com/masikol/barapost/wiki/fastQA5-sorter)
@@ -20,4 +19,5 @@ Welcome to the barapost wiki!
   - [FAST5 sorting](https://www.github.com/masikol/barapost/wiki/fastQA5-sorter#FAST5-sorting)
   - [FAST5 untwisting](https://www.github.com/masikol/barapost/wiki/fastQA5-sorter#FAST5-untwisting)
   - [BCsummarizer](https://www.github.com/masikol/barapost/wiki/BCsummarizer)
+- [Adding local fasta files to database](https://www.github.com/masikol/barapost/wiki/Adding-local-fasta-files-to-database)
 - [Workflow examples](https://www.github.com/masikol/barapost/wiki/Workflow-examples)

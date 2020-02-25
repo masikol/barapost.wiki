@@ -88,7 +88,7 @@ If you have your own FASTA files that can be used as reference sequences databas
 
 ### Examples
 
-Note for Windows users: `./prober.py` won't work on Windows -- type `py -3 prober.py` instead.
+Note for Windows users: `prober.py` won't work on Windows -- type `py -3 prober.py` instead.
 
   1. Process all FASTA and FASTQ files in working directory with default settings:
    prober.py

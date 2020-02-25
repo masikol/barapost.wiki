@@ -71,17 +71,11 @@ If you have your own FASTA files that can be used as database to blast against, 
 
     `OWN_SEQ_4 /some/happy/path/contigs.fasta_NODE_3_length_546787_cov_102.642226`
 
-    Sequences from assembly files affect sorting process in their own specific way (see "Notes about sorting" section in "fastQA5-sorter.py" decsription below, note number 4).
-
-4. If several hits have equal top value:
-
-  - if there is a user's (`-l`) sequence and a downloaded one among hits -- user's sequence takes precedence;
-
-  - if there are several user's sequences among hits -- all these user's sequeneces will be written to TSV file. And, further, sorter will duplicate sequence that aligns against several sequences good enough and place this sequence to multiple files.
+    Sequences from assembly files affect sorting process in their own specific way (see "Sorting details" section in sorter's [description](https://www.github.com/masikol/barapost/wiki/fastQA5-sorter), section #1).
 
 ### Examples
 
-Note for Windows users: `./barapost.py` won't work on Windows -- type `py -3 barapost.py` instead.
+Note for Windows users: `barapost.py` won't work on Windows -- type `py -3 barapost.py` instead.
 
   1. Process all FASTA and FASTQ files in working directory with default settings:
 
