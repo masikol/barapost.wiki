@@ -1,1 +1,1 @@
-[Home](home) * [Pre-requirements](pre-requirements) * [Installation](installation) * [prober](prober) * [barapost](barapost) * [fastQA5-sorter](fastQA5-sorter)
+[Home](home) * [Pre-requirements](pre-requirements) * [Installation](installation) * [prober](prober) * [barapost](barapost) * [fastQA5-sorter](fastQA5-sorter) * [Workflow-examples](Workflow-examples)
