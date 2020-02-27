@@ -5,19 +5,19 @@
 
 `prober.py && barapost.py && fastQA5-sorter.py`
 
-#### 2. You can try Barapost on test dataset named `test_reads.fastq` in `examples` directory (there are 10 reads in this file):
+#### 2. You can try Barapost on test dataset named `test_reads.fastq.gz` in `examples` directory (there are 100 reads in this file):
 
-Classify 4 (`-b 4`) reads with "prober.py". Two requests will be sent to NCBI BLAST server, each containing 2 (`-p 2`) reads. Search only among Bacteria (`-g 2`) reference sequences:
+Classify 10 (`-b 10`) reads with "prober.py". Two requests will be sent to NCBI BLAST server, each containing 5 (`-p 5`) reads. Search among Pseudomonas, Rhodococcus and Escherichia (`-g 286,1827,561`, correspondingly) reference sequences:
 
-`prober.py test_reads.fastq -b 4 -p 2 -g 2 -o classif_dir`
+`prober.py test_reads.fastq.gz -b 10 -p 5 -g 286,1827,561 -o classif_dir`
 
 Download reference genome sequences "discovered" by "prober.py", create a database on local machine and classify remaining reads using recently created database:
 
-`barapost.py test_reads.fastq -r classif_dir`
+`barapost.py test_reads.fastq.gz -r classif_dir`
 
 Sort classified reads and place sorted files to directory `some_sorted_reads`:
 
-`fastQA5-sorter.py test_reads.fastq -r classif_dir -o some_sorted_reads`
+`fastQA5-sorter.py test_reads.fastq.gz -r classif_dir -o some_sorted_reads`
 
 #### 3. Sorting a FAST5 file `raw_signal.fast5`.
 
