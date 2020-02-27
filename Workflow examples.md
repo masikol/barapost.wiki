@@ -7,7 +7,7 @@
 
 #### 2. You can try Barapost on test dataset named `test_reads.fastq.gz` in `examples` directory (there are 100 reads in this file):
 
-Classify 10 (`-b 10`) reads with "prober.py". Two requests will be sent to NCBI BLAST server, each containing 5 (`-p 5`) reads. Search among Pseudomonas, Rhodococcus and Escherichia (`-g 286,1827,561`, correspondingly) reference sequences:
+Classify 10 (`-b 10`) reads with "prober.py". Two requests will be sent to NCBI BLAST server, each containing 5 (`-p 5`) reads. Search among *Pseudomonas*, *Rhodococcus* and *Escherichia* (`-g 286,1827,561`, correspondingly) reference sequences:
 
 `prober.py test_reads.fastq.gz -b 10 -p 5 -g 286,1827,561 -o classif_dir`
 

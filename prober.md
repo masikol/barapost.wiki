@@ -105,12 +105,12 @@ Note for Windows users: `prober.py` won't work on Windows -- type `py -3 prober.
 `prober.py reads.fastq`
 
   4. Process a FASTQ file and a FASTA file with discoMegablast, packet size of 100 sequences.
-   Search only among Erwinia sequences (551 is Erwinia taxid):
+   Search only among Erwinia sequences (551 is *Erwinia* taxid):
 
 `prober.py reads_1.fastq.gz some_sequences.fasta -a discoMegablast -p 100 -g 551`
 
   5. Process all FASTQ and FASTA files in directory named `some_dir`.
    Process 300 sequences, packet size is 100 sequnces (3 packets will be sent).
-   Search only among Escherichia (taxid 561) and viral (taxid 10239) sequences:
+   Search only among *Escherichia* (taxid 561) and viral (taxid 10239) sequences:
 
 `prober.py -d some_dir -g 561,10239 -o outdir -b 300 -p 100`
