@@ -9,6 +9,11 @@ Script processes FASTQ and FASTA (as well as `.fastq.gz` and `.fasta.gz`) files.
 
 If you have your own FASTA files that can be used as database to blast against, you can omit "prober.py" step and go to "barapost.py" (see `-l` option).
 
+### Input files
+
+- Input FASTA and FASTQ files should be specified as positional arguments (see [examples](#Examples) below).
+- Input files must have different names. I.e. files `.../dir1/reads.fastq` and `.../dir2/reads.fastq` are not allowed.
+
 ### Default parameters
 
 - if no input files are specified, all FASTQ and FASTA files in current directory will be processed;
@@ -17,8 +22,6 @@ If you have your own FASTA files that can be used as database to blast against, 
 - numbers of threads to launch (`-t` option): 1 thread.
 
 ### Options
-
-- Files that you want "barapost.py" to process should be specified as positional arguments (see [Examples](#Examples) below).
 
 ```
     -h (--help) --- show help message.

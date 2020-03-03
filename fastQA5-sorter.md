@@ -5,6 +5,11 @@
 
 Moreover, it can sort FAST5 files according to taxonomic annotation of FASTQ files, that are in turn results of basecalling of these FAST5 files. See [FAST5 sorting](#FAST5-sorting) and [FAST5 untwisting](#FAST5-untwisting) sections below and Examples #4,5 in [Workflow examples section](#https://www.github.com/masikol/barapost/wiki/Workflow-examples).
 
+### Input files
+
+- Input FASTA and FASTQ files should be specified as positional arguments (see [examples](#Examples) below).
+- Input files must have different names. I.e. files `.../dir1/reads.fastq` and `.../dir2/reads.fastq` are not allowed.
+
 ### Default parameters
 
 - if no input files are specified, all FASTQ, FASTA and FAST5 files in current directory will be processed;
@@ -19,8 +24,6 @@ Moreover, it can sort FAST5 files according to taxonomic annotation of FASTQ fil
 - filtering by alignment coverage (`-c` option) is disabled;
 
 ### Options
-
-Files that you want "fastQA5-sorter.py" to process should be specified as positional arguments (see Examples below).
 
 ```
     -h (--help) --- show help message.
