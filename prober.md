@@ -11,6 +11,10 @@ This script processes FASTQ and FASTA (as well as `.fastq.gz` and `.fasta.gz`) f
 
 If you have your own FASTA files that can be used as reference sequences database to align against, you can omit "prober.py" step and go to "barapost.py" (see `-l` option in "barapost.py" [description](https://www.github.com/masikol/barapost/wiki/barapost).
 
+### Input files
+
+- Input FASTA and FASTQ files should be specified as positional arguments (see [examples](#Examples) below).
+- Input files must have different names. I.e. files `.../dir1/reads.fastq` and `.../dir2/reads.fastq` are not allowed.
 
 ### Default parameters
 
@@ -27,8 +31,6 @@ If you have your own FASTA files that can be used as reference sequences databas
   (i.e. does not prune them before submission (see '-x' option));
 
 ### Options
-
-- Files that you want "prober.py" to process should be specified as positional arguments (see [examples](#Examples) below).
 
 ```
     -h (--help) --- show help message.
