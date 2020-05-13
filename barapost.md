@@ -43,8 +43,11 @@ If you have your own FASTA files that can be used as database to blast against, 
         Available values: 0 for megaBlast, 1 for discoMegablast, 2 for blastn.
         Default is 0 (megaBlast);
 
-    -l (--local-fasta-to-db) --- your own FASTA file that will be added to downloaded database
+    -l (--local-fasta-to-db) --- your own (local) FASTA file that will be added to downloaded database
         (or used instead of it if you omit 'prober.py' step);
+
+    -s (--accession) --- accession(s) of GenBank record to download and
+        include in database. Multiple accession should be separated by comma without whitespaces;
 
     -t (--threads) --- number of CPU threads to use;
 ```

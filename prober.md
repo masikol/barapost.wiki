@@ -76,7 +76,7 @@ If you have your own FASTA files that can be used as reference sequences databas
 
 ### Explanation of output files
 
-- `"hits_to_download.tsv"` file in root of output directory. In this file you can find: accessions, GI numbers and definitions of Genbank records meant to be downloaded by "barapost.py" in order to create a database on your local machine.
+- `"hits_to_download.tsv"` file in root of output directory. In this file you can find: accessions and names of Genbank records meant to be downloaded by "barapost.py" in order to create a database on your local machine.
 
 - `"classification.tsv"` file in directory corresponding to a particular input file (for example, for input file `something.fastq` result directory name will be `something`). In this file you can find:
 

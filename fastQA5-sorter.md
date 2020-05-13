@@ -13,6 +13,7 @@ Moreover, it can sort FAST5 files according to taxonomic annotation of FASTQ fil
   nested in working directory;
 - "FAST5 untwisting" is disalbed;
 - number of CPU threads to use (`-t` option): 1;
+- output files will be compressed with gzip (`-z` option);
 - minimum mean quality of a read to keep (`-q` option): 10;
 - filtering by length (`-m` option) is disabled;
 - filtering by alignment identity (`-i` option) is disabled;
@@ -53,8 +54,8 @@ Files that you want "fastQA5-sorter.py" to process should be specified as positi
 
     -z (--gzip) --- Compress output files with gzip.
         Compression affects only FASTA and FASTQ files;
-        Values: 'true', 'false' (see Example #2).
-        'true' by default.
+        Values: 1 (compress), 0 (do not compress). See Example #2.
+        Default is 1.
 
     -t (--threads) --- number of CPU threads to use.
         Affects only FASTA and FASTQ sorting (for resons see section "Notes about sorting" #6).
