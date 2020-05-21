@@ -44,9 +44,18 @@ If you have your own FASTA files that can be used as reference sequences databas
     -o (--outdir) --- output directory.
        Default value: `barapost_result`;
 
-    -p (--packet-size) --- size of the packet, i.e. number of sequence to blast in one request.
-       It means that "prober.py" can preform multiple requests during single run.
-       Value: positive integer number. Default value is 100;
+    -c (--packet-mode) --- indicates how prober calculates size of packet.
+       Values:
+       0 -- packet size equals number of sequences in it [default mode];
+       1 -- packet size equals sum of lengths of sequences in it;
+       Mode 1 performs better if input sequences are sorted by length within input file;
+
+    -p (--packet-size) --- size of the packet (see option '-c' above for definition).
+       It implies that "prober.py" can perform multiple requests during single run.
+       Value: positive integer number.
+       Default value:
+       100 (sequences) for mode 0;
+       20_000 (base pairs) for mode 1;
 
     -a (--algorithm) --- BLASTn algorithm to use for alignment.
        Available values: 0 for megaBlast, 1 for discoMegablast, 2 for blastn.
