@@ -5,3 +5,4 @@
 * [**barapost**](barapost)
 * [**fastQA5-sorter**](fastQA5-sorter)
 * [**Workflow-examples**](Workflow-examples)
+* [**Using-on-Windows**](Using-on-Windows)

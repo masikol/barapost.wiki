@@ -21,3 +21,4 @@ Welcome to the barapost wiki!
   - [BCsummarizer](https://www.github.com/masikol/barapost/wiki/BCsummarizer)
 - [Adding local fasta files to database](https://www.github.com/masikol/barapost/wiki/Adding-local-fasta-files-to-database)
 - [Workflow examples](https://www.github.com/masikol/barapost/wiki/Workflow-examples)
+- [Using on Windows](https://www.github.com/masikol/barapost/wiki/Using-on-Windows)
