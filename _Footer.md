@@ -1,1 +1,1 @@
-[Home](home) * [Pre-requirements](pre-requirements) * [Installation](installation) * [prober](prober) * [barapost](barapost) * [fastQA5-sorter](fastQA5-sorter) * [Workflow-examples](Workflow-examples) * [Using-on-Windows](Using-on-Windows)
+[Home](home) * [Pre-requirements](pre-requirements) * [Installation](installation) * [prober](prober) * [barapost](barapost) * [barapost-binning](barapost-binning) * [Workflow-examples](Workflow-examples) * [Using-on-Windows](Using-on-Windows)

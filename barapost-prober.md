@@ -1,15 +1,15 @@
 
 ### Description
 
-**prober.py** -- This script is designed for taxonomic classification of nucleotide sequences by finding the most similar sequence in NCBI Nucleotide database using BLAST web service.
+**barapost-prober.py** -- This script is designed for taxonomic classification of nucleotide sequences by finding the most similar sequence in NCBI Nucleotide database using BLAST web service.
 
-Processing entire data set with "prober.py" is not expedient, since servers are in public use and handling a request can linger for a long time.
+Processing entire data set with "barapost-prober.py" is not expedient, since servers are in public use and handling a request can linger for a long time.
 
-Therefore the main goal of this script is to submit a relatively small probing batch (see `-b` option) of sequences to NCBI BLAST service and discover, what Genbank records can be downloaded and used as reference sequences in a database stored on local machine. Further classification will be performed by "barapost.py" on local machine.
+Therefore the main goal of this script is to submit a relatively small probing batch (see `-b` option) of sequences to NCBI BLAST service and discover, what Genbank records can be downloaded and used as reference sequences in a database stored on local machine. Further classification will be performed by "barapost-local.py" on local machine.
 
 This script processes FASTQ and FASTA (as well as `.fastq.gz` and `.fasta.gz`) files.
 
-If you have your own FASTA files that can be used as reference sequences database to align against, you can omit "prober.py" step and go to "barapost.py" (see `-l` option in "barapost.py" [description](https://www.github.com/masikol/barapost/wiki/barapost).
+If you have your own FASTA files that can be used as reference sequences database to align against, you can omit "barapost-prober.py" step and go to "barapost-local.py" (see `-l` option in "barapost-local.py" [description](https://www.github.com/masikol/barapost/wiki/barapost).
 
 ### Input files
 
@@ -18,7 +18,7 @@ If you have your own FASTA files that can be used as reference sequences databas
 
 ### Default parameters
 
-- if no input files are specified, "prober.py" processes
+- if no input files are specified, "barapost-prober.py" processes
   all FASTQ and FASTA files in working directory;
 - algorithm (see `-a` option): `0` (zero, i.e. megaBlast);
 - packet forming mode (see `-c` option): `0` (zero);
@@ -52,10 +52,10 @@ If you have your own FASTA files that can be used as reference sequences databas
        Values:
        0 -- packet size equals number of sequences in it [default mode];
        1 -- packet size equals sum of lengths of sequences in it;
-       Mode 1 performs better if input sequences are sorted by length within input file;
+       Mode 1 performs better if input sequences are binned by length within input file;
 
     -p (--packet-size) --- size of the packet (see option '-c' above for definition).
-       It implies that "prober.py" can perform multiple requests during single run.
+       It implies that "barapost-prober.py" can perform multiple requests during single run.
        Value: positive integer number.
        Default value:
        100 (sequences) for mode 0;
@@ -73,12 +73,12 @@ If you have your own FASTA files that can be used as reference sequences databas
        You can find your Taxonomy IDs here: 'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi';
 
     -b (--probing-batch-size) --- total number of sequences that will be submitted to BLAST server
-       during 'prober.py' run.
-       You can specify '-b all' to process all your sequeces by 'prober.py'.
+       during 'barapost-prober.py' run.
+       You can specify '-b all' to process all your sequeces by 'barapost-prober.py'.
        Value: positive integer number.
        Default value is 200;
 
-    -e (--email) --- your email. Please, specify your email when you run "prober.py",
+    -e (--email) --- your email. Please, specify your email when you run "barapost-prober.py",
        so that the NCBI can contact you if there is a problem. See EXAMPLE #2 below.
 
     -x (--max-seq-len) --- maximum length of a sequence that prober submits to NCBI BLAST service.
@@ -91,7 +91,7 @@ If you have your own FASTA files that can be used as reference sequences databas
 
 ### Explanation of output files
 
-- `"hits_to_download.tsv"` file in root of output directory. In this file you can find: accessions and names of Genbank records meant to be downloaded by "barapost.py" in order to create a database on your local machine.
+- `"hits_to_download.tsv"` file in root of output directory. In this file you can find: accessions and names of Genbank records meant to be downloaded by "barapost-local.py" in order to create a database on your local machine.
 
 - `"classification.tsv"` file in directory corresponding to a particular input file (for example, for input file `something.fastq` result directory name will be `something`). In this file you can find:
 
@@ -150,29 +150,29 @@ GGAC
 
 ### Examples
 
-Note for Windows users: `prober.py` won't work on Windows -- type `py -3 prober.py` instead.
+Note for Windows users: run `py -3 barapost-prober.py` in Windows console: `barapost-prober.py` won't work.
 
   1. Process all FASTA and FASTQ files in working directory with default settings:
-   prober.py
+   barapost-prober.py
 
-`prober.py`
+`barapost-prober.py`
 
   2. Process all files starting with "some_fasta" in the working directory with default settings.
    Provide NCBI with your email:
 
-`prober.py some_fasta* -e my.email@sth.com`
+`barapost-prober.py some_fasta* -e my.email@sth.com`
 
   3. Process one file with default settings:
 
-`prober.py reads.fastq`
+`barapost-prober.py reads.fastq`
 
   4. Process a FASTQ file and a FASTA file with discoMegablast, packet size of 100 sequences.
    Search only among Erwinia sequences (551 is *Erwinia* taxid):
 
-`prober.py reads_1.fastq.gz some_sequences.fasta -a discoMegablast -p 100 -g 551`
+`barapost-prober.py reads_1.fastq.gz some_sequences.fasta -a discoMegablast -p 100 -g 551`
 
   5. Process all FASTQ and FASTA files in directory named `some_dir`.
    Process 300 sequences, packet size is 100 sequnces (3 packets will be sent).
    Search only among *Escherichia* (taxid 561) and viral (taxid 10239) sequences:
 
-`prober.py -d some_dir -g 561,10239 -o outdir -b 300 -p 100`
+`barapost-prober.py -d some_dir -g 561,10239 -o outdir -b 300 -p 100`

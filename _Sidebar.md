@@ -3,6 +3,6 @@
 * [**Installation**](installation)
 * [**prober**](prober)
 * [**barapost**](barapost)
-* [**fastQA5-sorter**](fastQA5-sorter)
+* [**barapost-binning**](barapost-binning)
 * [**Workflow-examples**](Workflow-examples)
 * [**Using-on-Windows**](Using-on-Windows)

@@ -11,11 +11,11 @@ After that, you can find executable Python scripts in directory `barapost/barapo
 Or you can add this directory to your PATH variable so that you won't need to enter full script's path to run it -- just it's name, for example:
 
 ```
-prober.py some_reads.fastq
+barapost-prober.py some_reads.fastq
 ```
 instead of
 ```
-/home/user/some/more/long/useless/path/barapost/barapost/prober.py some_reads.fastq
+/home/user/some/more/long/useless/path/barapost/barapost/barapost-prober.py some_reads.fastq
 ```
 
 If you are not sure how to do this, following links can help you:
