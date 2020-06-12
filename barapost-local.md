@@ -81,7 +81,7 @@ If you have your own FASTA files that can be used as database to blast against, 
 
 ### Examples
 
-Note for Windows users: run `py -3 barapost-local.py` in Windows console: `barapost-local.py` won't work.
+Note for Windows users: run `py -3 barapost-local.py` in Windows console. `barapost-local.py` won't work.
 
   1. Process all FASTA and FASTQ files in working directory with default settings:
 

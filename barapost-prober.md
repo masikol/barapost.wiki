@@ -150,7 +150,7 @@ GGAC
 
 ### Examples
 
-Note for Windows users: run `py -3 barapost-prober.py` in Windows console: `barapost-prober.py` won't work.
+Note for Windows users: run `py -3 barapost-prober.py` in Windows console. `barapost-prober.py` won't work.
 
   1. Process all FASTA and FASTQ files in working directory with default settings:
    barapost-prober.py

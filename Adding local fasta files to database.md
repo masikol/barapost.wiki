@@ -2,7 +2,7 @@
 
 You can add sequences located in your local fasta files to database used by "barapost-local.py". You can do it either with `-l` option or by writing your file's path to `hits_to_download.tsv`.
 
-You can insert a lineage into IDs of your reference sequences in fasta format, so that "barapost-local.py" can recognize this lineage and save to taxonomy file. It may be benefitial at binning step: barapost-binningwill recognize saved taxonomy and will be able to apply "binning sensitivity" (`-s` option) to query sequences, which align against your added references sequence(s) with the highest score.
+You can insert a lineage into IDs of your reference sequences in fasta format, so that "barapost-local.py" can recognize this lineage and save to taxonomy file. It may be benefitial at binning step: barapost-binning will recognize saved taxonomy and will be able to apply "binning sensitivity" (`-s` option) to query sequences, which align against your added references sequence(s) with the highest score.
 
 Format of lineage is following:
 

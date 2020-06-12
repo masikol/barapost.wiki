@@ -47,7 +47,7 @@ The process ends with error message like this:
 
 > Read <read_ID> not found in TSV file containing taxonomic annotation.
 >
-> Try running barapost-binningwith '-u' (--untwist-fast5') flag.
+> Try running barapost-binning with '-u' (--untwist-fast5') flag.
 
 We will follow this suggestion and run:
 

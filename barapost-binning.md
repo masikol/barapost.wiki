@@ -43,7 +43,7 @@ Moreover, it can bin FAST5 files according to taxonomic annotation of FASTQ file
     -o (--outdir) --- output directory;
 
     -s (--binning-sensitivity) --- binning sensitivity,
-        i.e. the lowest taxonomy rank that barapost-binningregards;
+        i.e. the lowest taxonomy rank that barapost-binning regards;
         Available values:
         0 for domain, 1 for phylum, 2 for class, 3 for order,
         4 for family, 5 for genus, 6 for species.
@@ -97,7 +97,7 @@ Filters:
 - `trash` file. Too short (see `-m` option) and/or low-quality (see `-q` option) sequences will be placed in this file;
 - `align_trash` file. Sequences, which align to their best hit with low identity (see `-i` option) or coverage (see `-c` option) will be placed in this file;
 
-  Note that barapost-binningapplies identity and coverage filters after quality and length ones. It means that only those sequences will be placed to `align_trash` file, which pass quality and length filters.
+  Note that barapost-binning applies identity and coverage filters after quality and length ones. It means that only those sequences will be placed to `align_trash` file, which pass quality and length filters.
 
 - "unknown" file in which unclassified sequences will be placed;
 
@@ -148,7 +148,7 @@ This problem leads to an auxiliary script "BCsummarizer.py".
 
 ### Examples
 
-Note for Windows users: run `py -3 barapost-binning.py` in Windows console: `barapost-binning.py` won't work.
+Note for Windows users: run `py -3 barapost-binning.py` in Windows console. `barapost-binning.py` won't work.
 
   1. Process all FASTA, FASTQ and FAST5 files in working directory with default settings:
 
