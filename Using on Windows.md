@@ -1,5 +1,7 @@
 # Using Barapost on Windows
 
+Standart Windows `cmd` console isn't attractive. Therefore, we recommend to use ConEmu terminal emulator instead. It can be downloaded here: [https://conemu.github.io/](https://conemu.github.io/).
+
 BLAST+ toolkit has some troubles with Windows. Here I list these problems and ways to avoid them.
 
 1. Windows build of BLAST+ version 2.10.0 often fails to create database. Solution is to use BLAST+ version 2.9.0 instead.

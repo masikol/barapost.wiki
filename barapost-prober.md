@@ -41,8 +41,9 @@ If you have your own FASTA files that can be used as reference sequences databas
 
     -v (--version) --- show version;
 
-    -d (--indir) --- directory which contains FASTQ or FASTA files meant to be processed.
-       I.e. all FASTQ and FASTA files in this direcory will be processed;;
+    -d (--indir) --- directory which contains FASTQ or FASTA
+       files meant to be processed.
+       I.e. all FASTQ and FASTA files in this direcory will be processed;
 
     -o (--outdir) --- output directory.
        Default value: `barapost_result`;
@@ -55,7 +56,8 @@ If you have your own FASTA files that can be used as reference sequences databas
        Mode 1 performs better if input sequences are binned by length within input file;
 
     -p (--packet-size) --- size of the packet (see option '-c' above for definition).
-       It implies that "barapost-prober.py" can perform multiple requests during single run.
+       It implies that "barapost-prober.py" can perform
+       multiple requests during single run.
        Value: positive integer number.
        Default value:
        100 (sequences) for mode 0;
@@ -65,24 +67,29 @@ If you have your own FASTA files that can be used as reference sequences databas
        Available values: 0 for megaBlast, 1 for discoMegablast, 2 for blastn.
        Default is 0 (megaBlast);
 
- *  -g (--organisms) --- TaxIDs of organisms to align your sequences against. I.e. 'nr/nt' database slices.
+ *  -g (--organisms) --- TaxIDs of organisms to align your sequences against.
+       I.e. with this options you can specify 'nr/nt' database slices.
        Format of value (see Examples #4 and #5 below.):
          <organism1_taxid>,<organism2_taxid>...
        Spaces are NOT allowed.
        Default value is full 'nr/nt' database, i.e. no slices.
-       You can find your Taxonomy IDs here: 'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi';
+       You can find your Taxonomy IDs here:
+       'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi';
 
-    -b (--probing-batch-size) --- total number of sequences that will be submitted to BLAST server
-       during 'barapost-prober.py' run.
+    -b (--probing-batch-size) --- total number of sequences that
+       will be submitted to BLAST server during 'barapost-prober.py' run.
        You can specify '-b all' to process all your sequeces by 'barapost-prober.py'.
        Value: positive integer number.
        Default value is 200;
 
-    -e (--email) --- your email. Please, specify your email when you run "barapost-prober.py",
+    -e (--email) --- your email. Please, specify your
+       email when you run "barapost-prober.py",
        so that the NCBI can contact you if there is a problem. See EXAMPLE #2 below.
 
-    -x (--max-seq-len) --- maximum length of a sequence that prober submits to NCBI BLAST service.
-       If specified, prober will prune your sequences before submission in order to spare NCBI servers.
+    -x (--max-seq-len) --- maximum length of a sequence that
+       prober submits to NCBI BLAST service.
+       If specified, prober will prune your sequences before
+       submission in order to spare NCBI servers.
        This feature is disabled by default;
 ```
 
