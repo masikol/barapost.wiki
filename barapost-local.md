@@ -77,7 +77,7 @@ If you have your own FASTA files that can be used as database to blast against, 
 
     `OWN_SEQ_4 /some/happy/path/contigs.fasta_NODE_3_length_546787_cov_102.642226`
 
-    Sequences from assembly files affect binning process in their own specific way (see "Binning details" section in barapost-binnings [description](https://www.github.com/masikol/barapost/wiki/barapost-binning), section #1).
+    Sequences from assembly files affect binning process in their own specific way (see "Binning details" section in "barapost-binning" [description](https://www.github.com/masikol/barapost/wiki/barapost-binning), section #1).
 
 ### Examples
 
