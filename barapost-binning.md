@@ -23,6 +23,7 @@ Moreover, it can bin FAST5 files according to taxonomic annotation of FASTQ file
 - filtering by length (`-m` option) is disabled;
 - filtering by alignment identity (`-i` option) is disabled;
 - filtering by alignment coverage (`-c` option) is disabled;
+- barapost-binning generated trash file(s) (`-n` flag);
 
 ### Options
 
@@ -71,6 +72,10 @@ Moreover, it can bin FAST5 files according to taxonomic annotation of FASTQ file
         (but it can perform "FAST5 untwisting" in parallel);
 
 Filters:
+
+  -n (--no-trash) --- flag option. If specified:
+      1) trash files will not be outputed;
+      2) sequences, which does not pass filters, won't be written anywhere.
 
   Quality and length filters:
 
