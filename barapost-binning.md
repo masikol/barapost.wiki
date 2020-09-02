@@ -33,7 +33,7 @@ Moreover, it can bin FAST5 files according to taxonomic annotation of FASTQ file
 
     -v (--version) --- show version;
 
-    -r (--taxannot-resdir) --- result directory generated
+    -r (--annot-resdir) --- result directory generated
         by script 'barapost-binnig.py'
         This is directory specified to 'barapost-binnig.py' with '-o' option
         and to 'barapost-local.py' with '-r' option.
