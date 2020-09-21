@@ -82,6 +82,12 @@ If you have your own FASTA files that can be used as database to blast against, 
 
     Sequences from assembly files affect binning process in their own specific way (see "Binning details" section in "barapost-binning" [description](https://www.github.com/masikol/barapost/wiki/barapost-binning), section #1).
 
+### Lambda control detection
+
+In order to detect nanopore's lambda control sequences, barapost-local.py always includes 3.6 kb sequence of lambda phage (DNA-CS, ONT, United Kingdom) to reference database. Sequence is derived from [Koivunen, Sampo. "Evaluation of the Sequencing Pipeline for the Oxford Nanopore MinION Long-read DNA Sequencer." (2019).](https://helda.helsinki.fi/bitstream/handle/10138/303077/Koivunen_Sampo_Pro_gradu_2019.pdf) (Additional Data).
+
+In Barapost, DNA-CS sequence can be found in file `barapost/lambda_control/nanopore_lambda_DNA-CS_control.fasta.gz`.
+
 ### Examples
 
 Note for Windows users: run `py -3 barapost-local.py` in Windows console. `barapost-local.py` won't work.
