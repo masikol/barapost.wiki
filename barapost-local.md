@@ -119,3 +119,7 @@ Note for Windows users: run `py -3 barapost-local.py` in Windows console. `barap
    Reference sequence from file `my_own_sequence.fasta` will be included to the database. Use 4 CPU threads:
 
 `barapost-local.py some_reads.fastq -l my_own_sequence.fasta -t 4`
+
+  7. Compare two sets of contigs of the same genome. Here we have 50 sequences in `50_contigs.fasta` and 70 sequences in `70_contigs.fasta`. The latter contains more sequences, therefore, it should be passed to barapost-local with `-l` option. In terms of SQL, it will produce "OUTER JOIN".
+
+`barapost-local.py 50_contigs.fasta -l 70_contigs.fasta -r outdir`
