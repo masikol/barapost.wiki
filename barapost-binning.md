@@ -18,7 +18,6 @@ Moreover, it can bin FAST5 files according to taxonomic annotation of FASTQ file
   nested in working directory;
 - "FAST5 untwisting" is disalbed;
 - number of CPU threads to use (`-t` option): 1;
-- output files will be compressed with gzip (`-z` option);
 - minimum mean quality of a read to keep (`-q` option): 10;
 - filtering by length (`-m` option) is disabled;
 - filtering by alignment identity (`-i` option) is disabled;
@@ -59,11 +58,6 @@ Moreover, it can bin FAST5 files according to taxonomic annotation of FASTQ file
         ditributed among multiple FASTQ files.
         For details, see "FAST5 untwisting" section below.
         Disabled by default;
-
-    -z (--gzip) --- Compress output files with gzip.
-        Compression affects only FASTA and FASTQ files;
-        Values: 1 (compress), 0 (do not compress). See Example #2.
-        Default is 1.
 
     -t (--threads) --- number of CPU threads to use.
         Affects only FASTA and FASTQ binning
@@ -164,9 +158,9 @@ Note for Windows users: run `py -3 barapost-binning.py` in Windows console. `bar
 
 `barapost-binnig.py`
 
-  2. Process all files starting with "some_fasta" in the working directory with default settings. Move reads with mean quality < Q15 to "trash" file. Move sequences with shorter than 3000 b.p. to "trash" file. Move sequences, which align to best hit with identity or coverage lower than 90% to "trash" file. Do not compress output files:
+  2. Process all files starting with "some_fasta" in the working directory with default settings. Move reads with mean quality < Q15 to "trash" file. Move sequences with shorter than 3000 b.p. to "trash" file. Move sequences, which align to best hit with identity or coverage lower than 90% to "trash" file:
 
-`barapost-binnig.py some_my_fastq* -q 15 -m 3000 -i 90 -c 90 -z 0`
+`barapost-binnig.py some_my_fastq* -q 15 -m 3000 -i 90 -c 90`
 
   3. Process one FASTQ file with default settings. File `reads.fastq` has been already classified and results of classification are in directory `prober_outdir`:
 
