@@ -29,7 +29,6 @@ If you have your own FASTA files that can be used as reference sequences databas
 - database slices (see `-g` option): whole `nr/nt` database, i.e. no slices;
 - output directory (`-o` option): directory named `barapost_result`
   nested in working directory;
-- prober sends no email information (`-e` option) to NCBI;
 - prober sends sequences intact
   (i.e. does not prune them before submission (see `-x` option));
 
@@ -69,7 +68,7 @@ If you have your own FASTA files that can be used as reference sequences databas
 
  *  -g (--organisms) --- TaxIDs of organisms to align your sequences against.
        I.e. with this options you can specify 'nr/nt' database slices.
-       Format of value (see Examples #4 and #5 below.):
+       Format of value (see Examples #3 and #4 below.):
          <organism1_taxid>,<organism2_taxid>...
        Spaces are NOT allowed.
        Default value is full 'nr/nt' database, i.e. no slices.
@@ -81,10 +80,6 @@ If you have your own FASTA files that can be used as reference sequences databas
        You can specify '-b all' to process all your sequeces by 'barapost-prober.py'.
        Value: positive integer number.
        Default value is 200;
-
-    -e (--email) --- your email. Please, specify your
-       email when you run "barapost-prober.py",
-       so that the NCBI can contact you if there is a problem. See EXAMPLE #2 below.
 
     -x (--max-seq-len) --- maximum length of a sequence that
        prober submits to NCBI BLAST service.
@@ -98,7 +93,7 @@ If you have your own FASTA files that can be used as reference sequences databas
 
 ### Explanation of output files
 
-- `"hits_to_download.tsv"` file in root of output directory. In this file you can find: accessions and names of Genbank records meant to be downloaded by "barapost-local.py" in order to create a database on your local machine.
+- `"hits_to_download.tsv"` file in root of output directory. In this file you can find: accessions and names of Genbank records to be further downloaded by "barapost-local.py" in order to create a database on your local machine.
 
 - `"classification.tsv"` file in directory corresponding to a particular input file (for example, for input file `something.fastq` result directory name will be `something`). In this file you can find:
 
@@ -164,22 +159,17 @@ Note for Windows users: run `py -3 barapost-prober.py` in Windows console. `bara
 
 `barapost-prober.py`
 
-  2. Process all files starting with "some_fasta" in the working directory with default settings.
-   Provide NCBI with your email:
-
-`barapost-prober.py some_fasta* -e my.email@sth.com`
-
-  3. Process one file with default settings:
+  2. Process one file with default settings:
 
 `barapost-prober.py reads.fastq`
 
-  4. Process a FASTQ file and a FASTA file with discoMegablast, packet size of 100 sequences.
-   Search only among Erwinia sequences (551 is *Erwinia* taxid):
+  3. Process a FASTQ file and a FASTA file with discoMegablast, packet size of 100 sequences.
+   Search only among Erwinia sequences (551 is *Erwinia* taxID):
 
 `barapost-prober.py reads_1.fastq.gz some_sequences.fasta -a discoMegablast -p 100 -g 551`
 
-  5. Process all FASTQ and FASTA files in directory named `some_dir`.
+  4. Process all FASTQ and FASTA files in directory named `some_dir`.
    Process 300 sequences, packet size is 100 sequnces (3 packets will be sent).
-   Search only among *Escherichia* (taxid 561) and viral (taxid 10239) sequences:
+   Search only among *Escherichia* (taxID 561) and viral (taxID 10239) sequences:
 
 `barapost-prober.py -d some_dir -g 561,10239 -o outdir -b 300 -p 100`
