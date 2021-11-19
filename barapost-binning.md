@@ -103,7 +103,9 @@ Filters:
 
   Note that barapost-binning applies identity and coverage filters after quality and length ones. It means that only those sequences will be placed to `align_trash` file, which pass quality and length filters.
 
-- "unknown" file in which unclassified sequences will be placed;
+- an `unknown` file for sequences, for which no similarity was found during the classification;
+
+- a `classification_not_found` file for sequences, which have not been classified at all, but they exist in the input files.
 
 ### Binning details
 
