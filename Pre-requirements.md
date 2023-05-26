@@ -26,8 +26,8 @@
 
    - Linux (assumming that your packet manager is `apt` and you use `pip3` as Python package installer):
      ```
-     apt install libhdf5-dev
+     sudo apt install libhdf5-dev
      pip3 install h5py
      ```
 
-   Binning FAST5 files have been tested on Linux and Windows (`h5py` version 2.10.0 was used).
+   Binning FAST5 files have been tested on Linux and Windows (`h5py` version 3.8.0 was used).
